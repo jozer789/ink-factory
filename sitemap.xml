@@ -23,4 +23,16 @@
       <image:title>Эскиз тату — роза, линиворк</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://jozer789.github.io/ink-factory/blackwork/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jozer789.github.io/ink-factory/fineline/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
