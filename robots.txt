@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow:
+
+Sitemap: https://jozer789.github.io/ink-factory/sitemap.xml
